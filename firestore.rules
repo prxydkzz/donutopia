@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null &&
+             exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // Daftar admin: hanya bisa dibuat lewat Firebase Console (tidak bisa dari website)
+    match /admins/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+    }
+
+    match /orders/{orderId} {
+      // Pelanggan yang sudah login boleh membuat pesanan atas namanya sendiri
+      allow create: if request.auth != null
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.status == 'baru'
+                    && request.resource.data.items is list
+                    && request.resource.data.items.size() > 0
+                    && request.resource.data.items.size() <= 30
+                    && request.resource.data.total is number
+                    && request.resource.data.payMethod in ['cod', 'dana', 'gopay', 'shopeepay', 'seabank']
+                    && ((request.resource.data.payMethod == 'cod' && request.resource.data.payment == 'menunggu')
+                        || (request.resource.data.payMethod != 'cod' && request.resource.data.payment == 'lunas'));
+      // Admin membaca semua pesanan; pelanggan hanya pesanannya sendiri
+      allow read: if isAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update, delete: if isAdmin();
+    }
+  }
+}

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alat Tulis – DONUTOPIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <main class="inner">
+    <header class="page-hero"><h1>Alat Tulis Kantor</h1><p>Kebutuhan sekolah, kantor, dan prakarya.</p></header>
+    <section id="atk" class="sec">
+      <div class="filters" data-target="atkGrid">
+        <button class="chip active" data-f="all">Semua</button>
+        <button class="chip" data-f="tulis">Alat Tulis dan Koreksi</button>
+        <button class="chip" data-f="kertas">Kertas dan Buku</button>
+        <button class="chip" data-f="arsip">Pengarsipan dan Dokumen</button>
+        <button class="chip" data-f="perekat">Perekat dan Pemotong</button>
+        <button class="chip" data-f="meja">Perlengkapan Meja dan Penunjang</button>
+      </div>
+      <!-- CARA EDIT: data-cat = grup (harus sama dengan data-f tombol di atas), data-img = nama file gambar di images/atk (tanpa .jpg),
+           data-detail = deskripsi, data-spec = spesifikasi, data-pack = isi paket. Pisahkan tiap poin dengan tanda | -->
+      <div class="grid" id="atkGrid">
+        <article class="card"
+          data-cat="tulis"
+          data-detail="Pensil 2B merupakan alat tulis yang cocok digunakan untuk kegiatan menulis, menggambar, dan mengerjakan ujian|Memiliki tingkat kehitaman yang baik, goresan halus, serta nyaman digunakan untuk aktivitas sehari-hari di sekolah, kampus, maupun kantor"
+          data-spec="Nama Produk: Pensil 2B|Isi Kemasan: 12 batang|Jenis: Pensil kayu|Tingkat Kekerasan: 2B|Warna Isi: Hitam|Karakteristik: Goresan halus dan cukup pekat|Kegunaan: Menulis, menggambar, membuat sketsa, dan mengisi lembar jawaban ujian|Keunggulan: Mudah diraut, nyaman digunakan, dan cocok untuk kebutuhan alat tulis sehari-hari"
+          data-pack="1 kotak berisi 12 batang pensil 2B">
+          <div class="thumb" data-img="images/atk/pensil" data-alt="Pensil 2B (12 pcs)"><span class="ph">✏️</span></div>
+          <h3>Pensil 2B (12 pcs)</h3>
+          <p>Hitam pekat, mudah diserut.</p>
+          <p class="spec">Isi 12 batang · Pensil kayu · Kekerasan 2B</p>
+          <div class="row"><b>Rp 18.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="tulis"
+          data-detail="Pulpen gel dengan tinta halus dan cepat kering dalam warna pastel lembut|Nyaman dipakai untuk mencatat dan menghias jurnal"
+          data-spec="Nama Produk: Pulpen Gel Pastel|Jenis: Pulpen gel|Ukuran Ujung: 0,5 mm|Warna Tinta: Pastel|Karakteristik: Tinta halus dan cepat kering|Kegunaan: Mencatat, menulis, dan menghias jurnal|Keunggulan: Nyaman digunakan sehari-hari"
+          data-pack="1 buah pulpen gel pastel">
+          <div class="thumb" data-img="images/atk/pulpen gel" data-alt="Pulpen Gel Pastel"><span class="ph">🖊️</span></div>
+          <h3>Pulpen Gel Pastel</h3>
+          <p>Tinta halus, warna pastel lembut.</p>
+          <p class="spec">Ujung 0,5 mm · Tinta gel · Warna pastel</p>
+          <div class="row"><b>Rp 6.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="tulis"
+          data-detail="Spidol whiteboard dengan tinta pekat yang terlihat jelas dari jauh|Mudah dihapus dari papan putih tanpa meninggalkan noda|Cocok untuk kelas, rapat, dan presentasi"
+          data-spec="Nama Produk: Spidol Papan Tulis|Jenis: Spidol whiteboard|Tipe Ujung: Bulat|Warna: Hitam, biru, merah, hijau|Karakteristik: Tinta pekat dan mudah dihapus|Kegunaan: Papan tulis putih (whiteboard)|Keunggulan: Tinta cepat kering dan nyaman digenggam"
+          data-pack="1 buah spidol papan tulis">
+          <div class="thumb" data-img="images/atk/spidol papan" data-alt="Spidol Papan Tulis"><span class="ph">🖍️</span></div>
+          <h3>Spidol Papan Tulis</h3>
+          <p>Tinta jelas, mudah dihapus dari papan.</p>
+          <p class="spec">Ujung bulat · Tinta whiteboard · Mudah dihapus</p>
+          <div class="row"><b>Rp 12.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="tulis"
+          data-detail="Spidol berukuran kecil untuk menulis dan menandai dengan rapi|Tinta pekat dan tegas, cocok untuk label dan catatan|Praktis dibawa ke mana saja"
+          data-spec="Nama Produk: Spidol Kecil|Jenis: Spidol permanen|Tipe Ujung: Kecil|Warna: Hitam, biru, merah|Karakteristik: Tinta pekat dan cepat kering|Kegunaan: Menulis, menandai, dan memberi label|Keunggulan: Ukuran ringkas dan mudah dibawa"
+          data-pack="1 buah spidol kecil">
+          <div class="thumb" data-img="images/atk/spidol kecil" data-alt="Spidol Kecil"><span class="ph">🖋️</span></div>
+          <h3>Spidol Kecil</h3>
+          <p>Ujung kecil, tulisan rapi dan tegas.</p>
+          <p class="spec">Ujung kecil · Tinta permanen · Beberapa warna</p>
+          <div class="row"><b>Rp 5.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="tulis"
+          data-detail="Highlighter warna pastel untuk menandai poin penting di buku dan dokumen|Tinta tidak tembus kertas dan nyaman di mata|Ujung miring untuk garis tebal maupun tipis"
+          data-spec="Nama Produk: Stabilo Highlighter|Jenis: Penanda teks (highlighter)|Isi Kemasan: 6 warna|Warna: Pastel|Tipe Ujung: Miring|Kegunaan: Menandai teks pada buku dan dokumen|Keunggulan: Warna lembut dan tidak mudah tembus kertas"
+          data-pack="1 set berisi 6 highlighter warna pastel">
+          <div class="thumb" data-img="images/atk/stabilo" data-alt="Stabilo Highlighter"><span class="ph">🖍️</span></div>
+          <h3>Stabilo Highlighter</h3>
+          <p>Penanda teks warna pastel yang lembut.</p>
+          <p class="spec">Isi 6 warna · Ujung miring · Warna pastel</p>
+          <div class="row"><b>Rp 30.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="tulis"
+          data-detail="Penghapus karet yang menghapus goresan pensil sampai bersih|Tidak merusak atau menyobek kertas|Cocok untuk pensil 2B"
+          data-spec="Nama Produk: Penghapus Karet|Jenis: Penghapus pensil|Bahan: Karet|Warna: Putih|Karakteristik: Menghapus bersih dan tidak meninggalkan noda|Kegunaan: Menghapus tulisan pensil|Keunggulan: Tidak merusak kertas"
+          data-pack="1 buah penghapus">
+          <div class="thumb" data-img="images/atk/penghapus" data-alt="Penghapus Karet"><span class="ph">🧽</span></div>
+          <h3>Penghapus Karet</h3>
+          <p>Menghapus bersih tanpa merusak kertas.</p>
+          <p class="spec">Bahan karet · Warna putih · Bersih</p>
+          <div class="row"><b>Rp 3.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="tulis"
+          data-detail="Pita koreksi untuk menutup tulisan yang salah tanpa menunggu kering|Hasil rapi dan bisa langsung ditulis ulang|Tidak menetes dan mudah digunakan"
+          data-spec="Nama Produk: Tipe X (Correction Tape)|Jenis: Pita koreksi|Lebar Pita: ±5 mm|Warna: Putih|Karakteristik: Langsung kering dan rapi|Kegunaan: Menutup kesalahan tulisan|Keunggulan: Praktis dan tidak menetes"
+          data-pack="1 buah tipe x">
+          <div class="thumb" data-img="images/atk/tipe x" data-alt="Tipe X"><span class="ph">🩹</span></div>
+          <h3>Tipe X</h3>
+          <p>Koreksi rapi tanpa menunggu kering.</p>
+          <p class="spec">Correction tape · Lebar ±5 mm · Praktis</p>
+          <div class="row"><b>Rp 8.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="kertas"
+          data-detail="Kertas HVS putih bersih untuk mencetak dan fotokopi|Permukaan halus sehingga tinta dan toner menempel baik|Ukuran F4 pas untuk tugas, surat, dan dokumen kantor"
+          data-spec="Nama Produk: Kertas HVS F4|Jenis: Kertas HVS|Ukuran: F4 (±21,5 × 33 cm)|Gramatur: 70 gsm|Isi Kemasan: 500 lembar|Warna: Putih|Kegunaan: Cetak, fotokopi, dan menulis"
+          data-pack="1 rim kertas HVS F4 (500 lembar)">
+          <div class="thumb" data-img="images/atk/hvs f4" data-alt="Kertas HVS F4"><span class="ph">📄</span></div>
+          <h3>Kertas HVS F4</h3>
+          <p>Putih bersih, cocok untuk cetak dan fotokopi.</p>
+          <p class="spec">Ukuran F4 · 70 gsm · Isi 500 lembar</p>
+          <div class="row"><b>Rp 58.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="kertas"
+          data-detail="Kertas HVS ukuran A4 untuk cetak, fotokopi, dan dokumen resmi|Putih bersih dan halus, hasil cetak tajam|Cocok untuk kebutuhan sekolah, kampus, dan kantor"
+          data-spec="Nama Produk: Kertas HVS A4|Jenis: Kertas HVS|Ukuran: A4 (±21 × 29,7 cm)|Gramatur: 70 gsm|Isi Kemasan: 500 lembar|Warna: Putih|Kegunaan: Cetak, fotokopi, dan menulis"
+          data-pack="1 rim kertas HVS A4 (500 lembar)">
+          <div class="thumb" data-img="images/atk/hvs a4" data-alt="Kertas HVS A4"><span class="ph">📄</span></div>
+          <h3>Kertas HVS A4</h3>
+          <p>Putih halus, ukuran standar dokumen.</p>
+          <p class="spec">Ukuran A4 · 70 gsm · Isi 500 lembar</p>
+          <div class="row"><b>Rp 55.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="kertas"
+          data-detail="Buku folio bergaris dengan halaman lebar untuk laporan dan catatan panjang|Kertas tebal dan nyaman ditulisi|Cocok untuk tugas sekolah dan kuliah"
+          data-spec="Nama Produk: Buku Folio|Jenis: Buku folio bergaris|Ukuran: Folio|Jenis Kertas: Bergaris|Karakteristik: Halaman lebar dan kertas tebal|Kegunaan: Laporan, tugas, dan catatan panjang|Keunggulan: Rapi dan tahan lama"
+          data-pack="1 buku folio">
+          <div class="thumb" data-img="images/atk/folio" data-alt="Buku Folio"><span class="ph">📒</span></div>
+          <h3>Buku Folio</h3>
+          <p>Bergaris, halaman lebar untuk laporan.</p>
+          <p class="spec">Ukuran folio · Bergaris · Kertas tebal</p>
+          <div class="row"><b>Rp 12.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="kertas"
+          data-detail="Buku tulis bersampul motif dengan kertas tebal yang tidak mudah tembus tinta|Garis rapi untuk catatan sekolah dan kuliah"
+          data-spec="Nama Produk: Buku Tulis 38 Lembar|Jumlah Halaman: 38 lembar|Ukuran: ±A5|Jenis Kertas: Bergaris|Sampul: Bermotif|Karakteristik: Kertas tebal, tidak mudah tembus tinta|Kegunaan: Catatan sekolah dan kuliah"
+          data-pack="1 buku tulis 38 lembar">
+          <div class="thumb" data-img="images/atk/buku tulis" data-alt="Buku Tulis 38 Lembar"><span class="ph">📒</span></div>
+          <h3>Buku Tulis 38 Lembar</h3>
+          <p>Kertas tebal, sampul bermotif.</p>
+          <p class="spec">38 lembar · Ukuran ±A5 · Kertas bergaris</p>
+          <div class="row"><b>Rp 5.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="kertas"
+          data-detail="Notebook berjilid spiral yang bisa dibuka rata dan nyaman ditulisi|Sampul tebal melindungi halaman di dalamnya|Cocok untuk catatan kuliah, jurnal, dan agenda"
+          data-spec="Nama Produk: Notebook|Jenis: Notebook spiral|Ukuran: ±A5|Jilid: Spiral|Sampul: Tebal|Kegunaan: Catatan kuliah, jurnal, dan agenda|Keunggulan: Mudah dibuka rata dan tahan lama"
+          data-pack="1 buah notebook">
+          <div class="thumb" data-img="images/atk/notebook" data-alt="Notebook"><span class="ph">📓</span></div>
+          <h3>Notebook</h3>
+          <p>Spiral, sampul tebal, nyaman ditulisi.</p>
+          <p class="spec">Jilid spiral · Sampul tebal · Ukuran ±A5</p>
+          <div class="row"><b>Rp 15.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="kertas"
+          data-detail="Kertas catatan dengan perekat kuat yang mudah dilepas tanpa meninggalkan bekas|Warna cerah untuk penanda dan pengingat"
+          data-spec="Nama Produk: Sticky Notes|Jenis: Kertas catatan perekat|Ukuran: ±76 × 76 mm|Warna: Cerah, beragam warna|Karakteristik: Perekat kuat, mudah dilepas tanpa bekas|Kegunaan: Penanda dan pengingat"
+          data-pack="1 pak sticky notes">
+          <div class="thumb" data-img="images/atk/sticky notes" data-alt="Sticky Notes"><span class="ph">📝</span></div>
+          <h3>Sticky Notes</h3>
+          <p>Perekat kuat, warna cerah.</p>
+          <p class="spec">Ukuran ±76 × 76 mm · Warna cerah</p>
+          <div class="row"><b>Rp 7.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="arsip"
+          data-detail="Map untuk menyimpan dan merapikan dokumen|Melindungi kertas dari lecek dan kotor|Tersedia dalam beberapa warna"
+          data-spec="Nama Produk: Map Dokumen|Jenis: Map plastik|Warna: Beragam warna|Ukuran: Muat kertas A4/F4|Karakteristik: Ringan dan tidak mudah sobek|Kegunaan: Menyimpan dokumen dan tugas|Keunggulan: Mudah dibawa dan dibedakan per warna"
+          data-pack="1 buah map dokumen">
+          <div class="thumb" data-img="images/atk/map" data-alt="Map Dokumen"><span class="ph">📁</span></div>
+          <h3>Map Dokumen</h3>
+          <p>Menyimpan dokumen rapi dan terlindungi.</p>
+          <p class="spec">Bahan plastik · Warna-warni · Muat A4/F4</p>
+          <div class="row"><b>Rp 3.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="arsip"
+          data-detail="Klip kecil untuk menyatukan beberapa lembar kertas|Bahan logam yang kuat dan tidak mudah bengkok|Praktis untuk dokumen, tugas, dan catatan"
+          data-spec="Nama Produk: Klip Kecil (Paper Clip)|Jenis: Penjepit kertas|Bahan: Logam|Ukuran: Kecil|Isi Kemasan: 1 kotak|Kegunaan: Menyatukan lembar kertas|Keunggulan: Kuat dan tidak mudah bengkok"
+          data-pack="1 kotak klip kecil">
+          <div class="thumb" data-img="images/atk/klip kecil" data-alt="Klip Kecil (Paper Clip)"><span class="ph">📎</span></div>
+          <h3>Klip Kecil (Paper Clip)</h3>
+          <p>Menjepit beberapa lembar kertas dengan rapi.</p>
+          <p class="spec">Bahan logam · Ukuran kecil · Isi 1 kotak</p>
+          <div class="row"><b>Rp 5.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="arsip"
+          data-detail="Binder clip hitam untuk menjepit tumpukan kertas yang tebal|Jepitan kuat dan mudah dilepas|Bisa dipakai juga untuk menjepit catatan atau kemasan"
+          data-spec="Nama Produk: Klip Hitam (Binder Clip)|Jenis: Penjepit dokumen|Bahan: Logam|Warna: Hitam|Karakteristik: Jepitan kuat dan mudah dilepas|Kegunaan: Menjepit tumpukan kertas tebal|Keunggulan: Awet dan serbaguna"
+          data-pack="1 kotak klip hitam">
+          <div class="thumb" data-img="images/atk/klip hitam" data-alt="Klip Hitam (Binder Clip)"><span class="ph">📎</span></div>
+          <h3>Klip Hitam (Binder Clip)</h3>
+          <p>Penjepit dokumen tebal yang kuat.</p>
+          <p class="spec">Warna hitam · Bahan logam · Jepitan kuat</p>
+          <div class="row"><b>Rp 8.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="arsip"
+          data-detail="Stapler ringkas untuk menjilid beberapa lembar kertas|Dilengkapi isi staples sehingga langsung bisa dipakai|Ringan dan mudah digunakan"
+          data-spec="Nama Produk: Stapler &amp; Isi Staples|Jenis: Stapler (hekter)|Warna: Biru|Kelengkapan: Stapler dan isi staples|Karakteristik: Ringkas dan ringan|Kegunaan: Menjilid lembar kertas|Keunggulan: Mudah dipakai dan praktis"
+          data-pack="1 stapler dan 1 kotak isi staples">
+          <div class="thumb" data-img="images/atk/staples isi" data-alt="Stapler &amp; Isi Staples"><span class="ph">📌</span></div>
+          <h3>Stapler &amp; Isi Staples</h3>
+          <p>Stapler praktis lengkap dengan isinya.</p>
+          <p class="spec">Warna biru · Termasuk isi staples · Ringkas</p>
+          <div class="row"><b>Rp 15.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="arsip"
+          data-detail="Pelubang kertas 2 lubang untuk dokumen yang akan masuk ke map ring (binder)|Hasil lubang rapi dan lurus|Bodi kokoh dan nyaman ditekan"
+          data-spec="Nama Produk: Pelubang Kertas|Jenis: Punch hole 2 lubang|Warna: Pink|Kapasitas: Beberapa lembar sekaligus|Karakteristik: Hasil lubang rapi dan lurus|Kegunaan: Melubangi dokumen untuk map ring|Keunggulan: Kokoh dan nyaman ditekan"
+          data-pack="1 buah pelubang kertas">
+          <div class="thumb" data-img="images/atk/pelubang" data-alt="Pelubang Kertas"><span class="ph">🕳️</span></div>
+          <h3>Pelubang Kertas</h3>
+          <p>Lubang rapi untuk map ring.</p>
+          <p class="spec">2 lubang · Warna pink · Bodi kokoh</p>
+          <div class="row"><b>Rp 18.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="perekat"
+          data-detail="Lakban hitam dengan daya rekat kuat|Cocok untuk menempel, menutup kemasan, dan memperbaiki barang|Mudah disobek dengan tangan"
+          data-spec="Nama Produk: Lakban Hitam|Jenis: Lakban|Warna: Hitam|Karakteristik: Perekat kuat dan mudah disobek|Kegunaan: Merekatkan, menutup kemasan, dan memperbaiki|Keunggulan: Kuat dan serbaguna"
+          data-pack="1 gulung lakban hitam">
+          <div class="thumb" data-img="images/atk/lakban hitam" data-alt="Lakban Hitam"><span class="ph">📼</span></div>
+          <h3>Lakban Hitam</h3>
+          <p>Perekat kuat untuk merekat dan menutup.</p>
+          <p class="spec">Warna hitam · Perekat kuat · Mudah disobek</p>
+          <div class="row"><b>Rp 8.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="perekat"
+          data-detail="Pita perekat dua sisi untuk menempel kertas, karton, dan prakarya|Tidak berantakan seperti lem cair|Mudah dipotong sesuai kebutuhan"
+          data-spec="Nama Produk: Double Tape|Jenis: Pita perekat dua sisi|Warna: Putih|Karakteristik: Perekat kuat dan bersih|Kegunaan: Menempel kertas, karton, dan prakarya|Keunggulan: Tanpa lem dan tidak berantakan"
+          data-pack="1 gulung double tape">
+          <div class="thumb" data-img="images/atk/double tape" data-alt="Double Tape"><span class="ph">📼</span></div>
+          <h3>Double Tape</h3>
+          <p>Merekatkan dua permukaan tanpa lem.</p>
+          <p class="spec">Dua sisi · Perekat kuat · Mudah dipotong</p>
+          <div class="row"><b>Rp 4.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="perekat"
+          data-detail="Gunting dengan mata pisau tajam untuk memotong kertas dan karton|Pegangan nyaman dan tidak licin|Cocok untuk tugas sekolah dan prakarya"
+          data-spec="Nama Produk: Gunting|Jenis: Gunting serbaguna|Warna Pegangan: Pink|Bahan: Logam dan plastik|Karakteristik: Mata pisau tajam|Kegunaan: Memotong kertas, karton, dan prakarya|Keunggulan: Pegangan nyaman dan awet"
+          data-pack="1 buah gunting">
+          <div class="thumb" data-img="images/atk/gunting" data-alt="Gunting"><span class="ph">✂️</span></div>
+          <h3>Gunting</h3>
+          <p>Mata pisau tajam, pegangan nyaman.</p>
+          <p class="spec">Warna pink · Mata pisau tajam · Pegangan nyaman</p>
+          <div class="row"><b>Rp 10.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="perekat"
+          data-detail="Penggaris plastik bening dengan skala cm dan mm yang jelas dan tidak mudah pudar|Awet dan tidak mudah patah"
+          data-spec="Nama Produk: Penggaris 30 cm|Jenis: Penggaris plastik|Panjang: 30 cm|Warna: Bening|Skala: cm dan mm|Keunggulan: Skala jelas, tidak mudah pudar, dan awet"
+          data-pack="1 buah penggaris 30 cm">
+          <div class="thumb" data-img="images/atk/penggaris" data-alt="Penggaris 30 cm"><span class="ph">📏</span></div>
+          <h3>Penggaris 30 cm</h3>
+          <p>Bening, skala jelas dan awet.</p>
+          <p class="spec">Panjang 30 cm · Plastik bening · Skala cm/mm</p>
+          <div class="row"><b>Rp 4.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="perekat"
+          data-detail="Busur derajat untuk mengukur dan menggambar sudut|Skala jelas dan mudah dibaca|Cocok untuk pelajaran matematika dan gambar teknik"
+          data-spec="Nama Produk: Busur Derajat|Jenis: Alat ukur sudut|Bahan: Plastik bening|Skala: 0–180°|Karakteristik: Skala jelas dan mudah dibaca|Kegunaan: Mengukur dan menggambar sudut|Keunggulan: Ringan dan awet"
+          data-pack="1 buah busur derajat">
+          <div class="thumb" data-img="images/atk/busur" data-alt="Busur Derajat"><span class="ph">📐</span></div>
+          <h3>Busur Derajat</h3>
+          <p>Mengukur sudut dengan jelas.</p>
+          <p class="spec">Plastik bening · Skala 0–180° · Mudah dibaca</p>
+          <div class="row"><b>Rp 5.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="meja"
+          data-detail="Kalkulator meja dengan layar jelas dan tombol yang nyaman ditekan|Cocok untuk belajar, berhitung di kantor, dan menghitung belanja|Desain biru pastel yang manis di atas meja"
+          data-spec="Nama Produk: Kalkulator|Jenis: Kalkulator meja|Jumlah Digit: 12 digit|Warna: Biru pastel|Sumber Daya: Baterai|Kegunaan: Menghitung tugas, keuangan, dan belanja|Keunggulan: Tombol besar dan layar mudah dibaca"
+          data-pack="1 buah kalkulator">
+          <div class="thumb" data-img="images/atk/kalkulator" data-alt="Kalkulator"><span class="ph">🧮</span></div>
+          <h3>Kalkulator</h3>
+          <p>Tombol besar, layar jelas.</p>
+          <p class="spec">12 digit · Biru pastel · Tenaga baterai</p>
+          <div class="row"><b>Rp 45.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="meja"
+          data-detail="Bantalan tinta untuk stempel dengan tinta biru yang rata|Hasil cap jelas dan tidak belepotan|Wadah tertutup menjaga tinta tetap basah"
+          data-spec="Nama Produk: Stamp Pad|Jenis: Bantalan stempel|Warna Tinta: Biru|Bahan Wadah: Plastik dengan penutup|Karakteristik: Tinta rata dan menempel baik|Kegunaan: Bantalan tinta untuk stempel|Keunggulan: Praktis dan bisa diisi ulang dengan tinta stempel"
+          data-pack="1 buah stamp pad">
+          <div class="thumb" data-img="images/atk/stamp pad" data-alt="Stamp Pad"><span class="ph">🟦</span></div>
+          <h3>Stamp Pad</h3>
+          <p>Bantalan stempel biru, tinta rata.</p>
+          <p class="spec">Warna biru · Wadah plastik · Tinta rata</p>
+          <div class="row"><b>Rp 15.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="meja"
+          data-detail="Tinta isi ulang untuk bantalan stempel (stamp pad)|Warna pekat dan cepat kering di atas kertas|Tersedia dalam beberapa warna"
+          data-spec="Nama Produk: Tinta Stempel|Jenis: Tinta isi ulang stamp pad|Kemasan: Botol|Warna: Beragam warna|Karakteristik: Pekat dan cepat kering|Kegunaan: Mengisi ulang bantalan stempel|Keunggulan: Hemat dan praktis"
+          data-pack="1 botol tinta stempel">
+          <div class="thumb" data-img="images/atk/tinta stempel" data-alt="Tinta Stempel"><span class="ph">🧴</span></div>
+          <h3>Tinta Stempel</h3>
+          <p>Isi ulang tinta untuk stamp pad.</p>
+          <p class="spec">Botol kecil · Beberapa warna · Isi ulang</p>
+          <div class="row"><b>Rp 12.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="meja"
+          data-detail="Tinta isi ulang untuk printer tinta (ink tank) seri Epson 664|Satu set lengkap empat warna untuk cetak teks dan gambar|Hasil cetak tajam dan warna cerah"
+          data-spec="Nama Produk: Tinta Printer Epson 664|Jenis: Tinta isi ulang printer|Merek: Epson|Seri: 664|Warna: Hitam, cyan, magenta, kuning|Kemasan: Botol|Kegunaan: Mengisi ulang printer tinta (ink tank)|Keunggulan: Hasil cetak tajam dan warna cerah"
+          data-pack="1 set berisi 4 botol tinta (hitam, cyan, magenta, kuning)">
+          <div class="thumb" data-img="images/atk/tinta printer" data-alt="Tinta Printer Epson 664"><span class="ph">🖨️</span></div>
+          <h3>Tinta Printer Epson 664</h3>
+          <p>Tinta isi ulang untuk printer tinta.</p>
+          <p class="spec">Seri 664 · Isi 4 warna · Botol isi ulang</p>
+          <div class="row"><b>Rp 120.000</b><button class="add">+ Tambah</button></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="db.js"></script>
+  <script src="layout.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

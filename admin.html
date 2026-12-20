@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin & Produksi – DONUTOPIA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login" id="login" hidden>
+    <form class="m-box" id="loginForm">
+      <h3 style="text-align:center;color:var(--pink-d);padding-top:8px">🍩 DONUTOPIA Admin</h3>
+      <input type="email" id="email" placeholder="Email admin" autocomplete="username" required>
+      <input type="password" id="pin" placeholder="Kata sandi" autocomplete="current-password" required>
+      <button class="btn" type="submit">Masuk</button>
+      <p class="hint" id="loginErr"></p>
+    </form>
+  </div>
+
+  <div class="adm" id="app" hidden>
+    <div class="adm-top">
+      <div><h1>🍩 Panel Pesanan</h1><p class="mode" id="modeInfo"></p></div>
+      <div><a class="btn ghost" href="index.html">Ke toko</a> <button class="btn ghost" id="logout">Keluar</button></div>
+    </div>
+    <div class="stats-row" id="stats"></div>
+    <div class="tabs" id="tabs">
+      <button class="chip active" data-v="admin">👩‍💼 Admin – Semua Pesanan</button>
+      <button class="chip" data-v="produksi">👨‍🍳 Produksi – Antrian</button>
+    </div>
+    <div class="tabs" id="filters"></div>
+    <div id="list"></div>
+  </div>
+
+  <div id="toast" role="status"></div>
+  <script src="config.js"></script>
+  <script src="db.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

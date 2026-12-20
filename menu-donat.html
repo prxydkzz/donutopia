@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu Donat – DONUTOPIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <main class="inner">
+    <header class="page-hero"><h1>Menu Donat</h1><p>Dibuat segar setiap hari. Pilih rasa favoritmu.</p></header>
+    <section id="donat" class="sec">
+      <div class="filters" data-target="donatGrid">
+        <button class="chip active" data-f="all">Semua</button>
+        <button class="chip" data-f="satuan">Satuan</button>
+        <button class="chip" data-f="mix">Paket Mix</button>
+      </div>
+      <!-- CARA EDIT: data-cat = grup (harus sama dengan data-f tombol di atas), data-img = nama file gambar di images/donat (tanpa .jpg),
+           data-detail = deskripsi, data-spec = spesifikasi, data-pack = isi paket. Pisahkan tiap poin dengan tanda | -->
+      <div class="grid" id="donatGrid">
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat empuk yang digulingkan di gula sehingga manis dan sedikit renyah di permukaan|Rasa manis sederhana yang disukai semua umur|Cocok untuk teman minum teh atau kopi"
+          data-spec="Nama Produk: Donat Gula|Jenis: Donat|Rasa: Manis gula|Topping: Gula halus|Ukuran: ±9 cm|Berat: ±55 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat gula">
+          <div class="thumb" data-img="images/donat/gula" data-alt="Donat Gula"><span class="ph">🍩</span></div>
+          <h3>Donat Gula</h3>
+          <p>Bertabur gula, manis sederhana.</p>
+          <p class="spec">Rasa manis gula · Ukuran ±9 cm · Empuk</p>
+          <div class="row"><b>Rp 6.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat empuk dengan lapisan glasir coklat pekat yang mengilap|Dihiasi garis tipis di atas glasirnya|Pilihan favorit pencinta coklat"
+          data-spec="Nama Produk: Donat Coklat|Jenis: Donat|Rasa: Manis coklat|Topping: Glasir coklat dengan hiasan garis|Ukuran: ±9 cm|Berat: ±65 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat coklat">
+          <div class="thumb" data-img="images/donat/coklat" data-alt="Donat Coklat"><span class="ph">🍫</span></div>
+          <h3>Donat Coklat</h3>
+          <p>Glasir coklat pekat yang mengilap.</p>
+          <p class="spec">Glasir coklat · Ukuran ±9 cm · Berat ±65 g</p>
+          <div class="row"><b>Rp 8.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat berlapis coklat dengan taburan misis (meses) coklat yang renyah|Rasa coklat pekat dan manis|Tekstur empuk di dalam dan sedikit renyah di atas"
+          data-spec="Nama Produk: Donat Coklat Misis|Jenis: Donat|Rasa: Manis coklat|Topping: Coklat dan misis coklat|Ukuran: ±9 cm|Berat: ±65 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat coklat misis">
+          <div class="thumb" data-img="images/donat/coklat misis" data-alt="Donat Coklat Misis"><span class="ph">🍫</span></div>
+          <h3>Donat Coklat Misis</h3>
+          <p>Coklat dengan taburan misis renyah.</p>
+          <p class="spec">Coklat · Misis coklat · Ukuran ±9 cm</p>
+          <div class="row"><b>Rp 8.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat dengan siraman saus caramel dan taburan remah renyah di atasnya|Manis dengan aroma karamel yang gurih|Perpaduan lembut dan renyah di setiap gigitan"
+          data-spec="Nama Produk: Donat Caramel|Jenis: Donat|Rasa: Manis caramel|Topping: Saus caramel dan remah renyah|Ukuran: ±9 cm|Berat: ±70 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat caramel">
+          <div class="thumb" data-img="images/donat/caramel" data-alt="Donat Caramel"><span class="ph">🍯</span></div>
+          <h3>Donat Caramel</h3>
+          <p>Saus caramel dan remah renyah.</p>
+          <p class="spec">Saus caramel · Remah renyah · Ukuran ±9 cm</p>
+          <div class="row"><b>Rp 10.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat berlapis glasir taro berwarna ungu dengan taburan meses warna-warni|Rasa manis lembut khas taro|Tampilannya cantik dan disukai anak-anak"
+          data-spec="Nama Produk: Donat Taro|Jenis: Donat|Rasa: Manis lembut taro|Topping: Glasir taro dan meses warna-warni|Ukuran: ±9 cm|Berat: ±65 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat taro">
+          <div class="thumb" data-img="images/donat/taro" data-alt="Donat Taro"><span class="ph">🍇</span></div>
+          <h3>Donat Taro</h3>
+          <p>Glasir taro ungu, meses warna-warni.</p>
+          <p class="spec">Glasir taro · Meses warna-warni · ±9 cm</p>
+          <div class="row"><b>Rp 10.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat berlapis glasir matcha berwarna hijau dengan taburan di atasnya|Rasa teh hijau yang manis dengan sedikit rasa pahit|Cocok untuk pencinta matcha"
+          data-spec="Nama Produk: Donat Matcha|Jenis: Donat|Rasa: Manis dengan sedikit pahit teh hijau|Topping: Glasir matcha|Ukuran: ±9 cm|Berat: ±65 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat matcha">
+          <div class="thumb" data-img="images/donat/matcha" data-alt="Donat Matcha"><span class="ph">🍵</span></div>
+          <h3>Donat Matcha</h3>
+          <p>Glasir matcha hijau yang harum.</p>
+          <p class="spec">Glasir matcha · Ukuran ±9 cm · Berat ±65 g</p>
+          <div class="row"><b>Rp 11.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat bertabur remah biskuit Oreo hitam-putih yang renyah|Manis dengan rasa coklat yang gurih|Favorit anak muda dan pencinta biskuit"
+          data-spec="Nama Produk: Donat Oreo|Jenis: Donat|Rasa: Manis coklat dan gurih|Topping: Remah biskuit Oreo|Ukuran: ±9 cm|Berat: ±70 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat oreo">
+          <div class="thumb" data-img="images/donat/oreo" data-alt="Donat Oreo"><span class="ph">🍪</span></div>
+          <h3>Donat Oreo</h3>
+          <p>Bertabur remah biskuit Oreo.</p>
+          <p class="spec">Remah Oreo · Ukuran ±9 cm · Berat ±70 g</p>
+          <div class="row"><b>Rp 11.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="satuan"
+          data-detail="Donat bertabur remah red velvet berwarna merah menyala|Rasa manis lembut dengan sentuhan coklat|Tampilan mencolok dan cocok untuk hadiah"
+          data-spec="Nama Produk: Donat Red Velvet|Jenis: Donat|Rasa: Manis lembut red velvet|Topping: Remah red velvet|Ukuran: ±9 cm|Berat: ±70 g|Keunggulan: Dibuat segar setiap pagi"
+          data-pack="1 buah donat red velvet">
+          <div class="thumb" data-img="images/donat/red velvet" data-alt="Donat Red Velvet"><span class="ph">❤️</span></div>
+          <h3>Donat Red Velvet</h3>
+          <p>Remah red velvet merah menyala.</p>
+          <p class="spec">Remah red velvet · Ukuran ±9 cm · ±70 g</p>
+          <div class="row"><b>Rp 12.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="mix"
+          data-detail="Paket hemat berisi 2 donat dengan topping berbeda dalam satu kemasan|Pas dinikmati berdua atau sebagai camilan|Komposisi topping mengikuti gambar dan stok hari itu"
+          data-spec="Nama Produk: Paket Mix 1 (Isi 2)|Jenis: Paket donat mix|Isi: 2 donat|Topping: 1 donat glasir pink dan 1 donat coklat bertabur kacang|Ukuran Donat: ±9 cm|Kemasan: Kotak kecil|Keunggulan: Lebih hemat dibanding beli satuan"
+          data-pack="1 kotak kecil berisi 2 donat aneka topping">
+          <div class="thumb" data-img="images/donat/mix 1" data-alt="Paket Mix 1 (Isi 2)"><span class="ph">🎁</span></div>
+          <h3>Paket Mix 1 (Isi 2)</h3>
+          <p>2 donat beda topping, pas untuk berdua.</p>
+          <p class="spec">Isi 2 donat · Topping berbeda · Hemat</p>
+          <div class="row"><b>Rp 19.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="mix"
+          data-detail="Paket hemat berisi 6 donat dengan topping berbeda dalam satu kemasan|Cocok untuk berbagi di rumah atau kelas|Komposisi topping mengikuti gambar dan stok hari itu"
+          data-spec="Nama Produk: Paket Mix 2 (Isi 6)|Jenis: Paket donat mix|Isi: 6 donat|Topping: Aneka topping (coklat, meses, buah, dan lainnya)|Ukuran Donat: ±9 cm|Kemasan: Kotak karton|Keunggulan: Lebih hemat dibanding beli satuan"
+          data-pack="1 kotak karton berisi 6 donat aneka topping">
+          <div class="thumb" data-img="images/donat/mix 2 isi 6" data-alt="Paket Mix 2 (Isi 6)"><span class="ph">🎁</span></div>
+          <h3>Paket Mix 2 (Isi 6)</h3>
+          <p>Aneka topping dalam satu kotak.</p>
+          <p class="spec">Isi 6 donat · Topping berbeda · Hemat</p>
+          <div class="row"><b>Rp 50.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="mix"
+          data-detail="Paket hemat berisi 6 donat dengan topping berbeda dalam satu kemasan|Cocok untuk berbagi bersama teman dan keluarga|Komposisi topping mengikuti gambar dan stok hari itu"
+          data-spec="Nama Produk: Paket Mix 3 (Isi 6)|Jenis: Paket donat mix|Isi: 6 donat|Topping: Aneka topping (taburan putih, coklat, dan lainnya)|Ukuran Donat: ±9 cm|Kemasan: Kotak karton|Keunggulan: Lebih hemat dibanding beli satuan"
+          data-pack="1 kotak karton berisi 6 donat aneka topping">
+          <div class="thumb" data-img="images/donat/mix 3 isi 6" data-alt="Paket Mix 3 (Isi 6)"><span class="ph">🎁</span></div>
+          <h3>Paket Mix 3 (Isi 6)</h3>
+          <p>Enam donat pilihan untuk berbagi.</p>
+          <p class="spec">Isi 6 donat · Topping berbeda · Hemat</p>
+          <div class="row"><b>Rp 50.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="mix"
+          data-detail="Paket hemat berisi 6 donat dengan topping berbeda dalam satu kemasan|Topping lebih meriah dan cantik untuk hadiah|Komposisi topping mengikuti gambar dan stok hari itu"
+          data-spec="Nama Produk: Paket Mix 5 (Isi 6)|Jenis: Paket donat mix|Isi: 6 donat|Topping: Aneka topping meriah (coklat, taburan, dan lainnya)|Ukuran Donat: ±9 cm|Kemasan: Kotak karton|Keunggulan: Lebih hemat dibanding beli satuan"
+          data-pack="1 kotak karton berisi 6 donat aneka topping">
+          <div class="thumb" data-img="images/donat/mix 5 isi 6" data-alt="Paket Mix 5 (Isi 6)"><span class="ph">🎁</span></div>
+          <h3>Paket Mix 5 (Isi 6)</h3>
+          <p>Topping lebih meriah, isi 6.</p>
+          <p class="spec">Isi 6 donat · Topping berbeda · Hemat</p>
+          <div class="row"><b>Rp 55.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="mix"
+          data-detail="Paket hemat berisi 9 donat dengan topping berbeda dalam satu kemasan|Tersusun rapi 3 × 3 dan cocok untuk acara kecil|Komposisi topping mengikuti gambar dan stok hari itu"
+          data-spec="Nama Produk: Paket Mix 6 (Isi 9)|Jenis: Paket donat mix|Isi: 9 donat|Topping: Aneka topping (krim, coklat, buah, dan lainnya)|Ukuran Donat: ±9 cm|Kemasan: Kotak karton|Keunggulan: Lebih hemat dibanding beli satuan"
+          data-pack="1 kotak karton berisi 9 donat aneka topping">
+          <div class="thumb" data-img="images/donat/mix 6 isi 9" data-alt="Paket Mix 6 (Isi 9)"><span class="ph">🎁</span></div>
+          <h3>Paket Mix 6 (Isi 9)</h3>
+          <p>Sembilan donat dalam kotak 3×3.</p>
+          <p class="spec">Isi 9 donat · Topping berbeda · Hemat</p>
+          <div class="row"><b>Rp 75.000</b><button class="add">+ Tambah</button></div>
+        </article>
+        <article class="card"
+          data-cat="mix"
+          data-detail="Paket hemat berisi 12 donat dengan topping berbeda dalam satu kemasan|Satu lusin pas untuk rapat kantor, arisan, atau acara|Komposisi topping mengikuti gambar dan stok hari itu"
+          data-spec="Nama Produk: Paket Mix 4 (Isi 12)|Jenis: Paket donat mix|Isi: 12 donat|Topping: Aneka topping lengkap (coklat, buah, krim, taburan)|Ukuran Donat: ±9 cm|Kemasan: Kotak karton|Keunggulan: Lebih hemat dibanding beli satuan"
+          data-pack="1 kotak karton berisi 12 donat aneka topping">
+          <div class="thumb" data-img="images/donat/mix 4 isi 12" data-alt="Paket Mix 4 (Isi 12)"><span class="ph">🎁</span></div>
+          <h3>Paket Mix 4 (Isi 12)</h3>
+          <p>Satu lusin untuk acara dan kantor.</p>
+          <p class="spec">Isi 12 donat · Topping berbeda · Hemat</p>
+          <div class="row"><b>Rp 95.000</b><button class="add">+ Tambah</button></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="db.js"></script>
+  <script src="layout.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
