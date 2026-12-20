@@ -16,7 +16,7 @@
   const footer = `<footer>
     <div class="f-logo">🍩 DONUTOPIA</div>
     <div class="f-links">${links}</div>
-    <p>© 2026 DONUTOPIA. Dibuat dengan 🍩 dan cinta.</p>
+    <p class="f-copy">©2026 DONUTOPIA<span class="f-love"> <a href="tentang.html#tim">Kenali tim kami</a></span></p>
   </footer>`;
 
   const shared = `<section class="auth" id="auth" hidden>
@@ -68,8 +68,7 @@
           <div><small>Nomor tujuan</small><b id="payNum"></b><small id="payName"></small></div>
           <button type="button" class="chip" id="payCopy">Salin</button>
         </div>
-        <div class="pay-qr" id="payQr"></div>
-        <p class="hint">Scan QR (QRIS) atau transfer sebesar <b id="payAmt"></b>, lalu tekan Buat Pesanan. Pembayaran e-wallet langsung tercatat lunas.</p>
+        <p class="hint">Transfer sebesar <b id="payAmt"></b> ke nomor di atas (cek nama pemilik sebelum mengirim), lalu tekan Buat Pesanan. Pembayaran e-wallet langsung tercatat lunas.</p>
       </div>
       <p class="hint" id="payCod" hidden>Bayar tunai saat pesanan diterima / diambil. Status pembayaran menunggu sampai uang diterima.</p>
       <div class="tot"><span>Total</span><b id="coTotal"></b></div>
@@ -131,13 +130,14 @@
 })();
 
 
-/* ===== BACKSOUND SANTAI (loop, dimulai saat pengunjung pertama kali menyentuh halaman) ===== */
+/* ===== BACKSOUND SANTAI (loop). Browser/HP memblokir suara otomatis, jadi mulai saat pengunjung pertama kali mengetuk layar ===== */
 (function () {
   const src = (typeof DONUTOPIA !== 'undefined' && DONUTOPIA.musik) || 'audio/backsound.mp3';
-  const KEY = 'donutopia_music', TK = 'donutopia_music_t', EV = ['pointerdown', 'keydown', 'touchstart'];
-  const a = new Audio(src); a.loop = true; a.volume = .25; a.preload = 'auto';
+  const KEY = 'donutopia_music', TK = 'donutopia_music_t';
+  const EV = ['click', 'touchend', 'pointerup', 'keydown'];     // HP hanya menganggap ketukan selesai (touchend/click) sebagai izin memutar suara
+  const a = new Audio(); a.src = src; a.loop = true; a.volume = .25; a.preload = 'metadata';
   const btn = document.createElement('button');
-  btn.id = 'musicBtn'; btn.type = 'button'; btn.hidden = true; document.body.appendChild(btn);
+  btn.id = 'musicBtn'; btn.type = 'button'; document.body.appendChild(btn);   // selalu tampil (HP tidak memuat lagu sebelum diputar)
   let want = localStorage.getItem(KEY) !== 'off', saved = 0;
 
   const paint = () => {
@@ -145,28 +145,28 @@
     btn.textContent = on ? '🔊' : '🔇'; btn.classList.toggle('on', on);
     btn.title = on ? 'Matikan musik' : 'Nyalakan musik'; btn.setAttribute('aria-label', btn.title);
   };
+  const missing = err => { if (err && err.name === 'NotSupportedError') btn.hidden = true; };   // file mp3 belum ada
+  paint();
   a.addEventListener('loadedmetadata', () => {                 // lanjut dari posisi terakhir saat pindah halaman
     const t = parseFloat(localStorage.getItem(TK));
     if (t > 0 && t < a.duration) a.currentTime = t;
   });
-  a.addEventListener('canplay', () => { btn.hidden = false; paint(); }, { once: true });
-  a.addEventListener('error', () => { btn.hidden = true; });  // file mp3 belum ada: tombol disembunyikan
+  a.addEventListener('error', () => { if (a.error && a.error.code === 4) btn.hidden = true; });
   a.addEventListener('play', paint); a.addEventListener('pause', paint);
   a.addEventListener('timeupdate', () => {
     const n = Date.now(); if (n - saved > 2000) { saved = n; localStorage.setItem(TK, a.currentTime.toFixed(1)); }
   });
   addEventListener('pagehide', () => localStorage.setItem(TK, a.currentTime.toFixed(1)));
 
-  // browser memblokir suara otomatis: mulai pada sentuhan/klik pertama
   const kick = e => {
-    if (!want || e.target === btn) return;
-    a.play().then(() => EV.forEach(v => removeEventListener(v, kick))).catch(() => {});
+    if (!want || (e.target && e.target.closest && e.target.closest('#musicBtn'))) return;
+    a.play().then(() => EV.forEach(v => removeEventListener(v, kick, true))).catch(missing);
   };
-  EV.forEach(v => addEventListener(v, kick, { passive: true }));
-  if (want) a.play().catch(() => {});
+  EV.forEach(v => addEventListener(v, kick, { passive: true, capture: true }));
+  if (want) a.play().catch(() => {});                          // di desktop kadang langsung diizinkan
 
   btn.onclick = () => {
-    if (a.paused) { want = true; a.play().catch(() => {}); } else { want = false; a.pause(); }
+    if (a.paused) { want = true; a.play().catch(missing); } else { want = false; a.pause(); }
     localStorage.setItem(KEY, want ? 'on' : 'off'); paint();
   };
 })();

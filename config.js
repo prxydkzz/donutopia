@@ -19,15 +19,27 @@ const DONUTOPIA = {
 
   // Metode pembayaran. E-wallet: pesanan langsung tercatat LUNAS. COD: menunggu sampai barang diterima & dibayar.
   // !! GANTI nomor & nama rekening tim keuangan di bawah dengan yang asli !!
-  // QR QRIS: taruh gambarnya di folder images/qris/ (dana.png, gopay.png, shopeepay.png, seabank.png)
   bayar: {
     cod:       { nama: 'Cash di tempat (COD)', ewallet: false },
-    dana:      { nama: 'DANA',      ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '081200000011', qr: 'images/qris/dana' },
-    gopay:     { nama: 'GoPay',     ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '081200000012', qr: 'images/qris/gopay' },
-    shopeepay: { nama: 'ShopeePay', ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '081200000013', qr: 'images/qris/shopeepay' },
-    seabank:   { nama: 'SeaBank',   ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '901234567890', qr: 'images/qris/seabank' }
+    dana:      { nama: 'DANA',      ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '081200000011' },
+    shopeepay: { nama: 'ShopeePay', ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '081200000013' },
+    seabank:   { nama: 'SeaBank',   ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '901234567890' }
   },
 
   // Backsound santai (taruh file mp3 di folder audio/)
-  musik: 'audio/backsound.mp3'
+  musik: 'audio/backsound.mp3',
+
+  // Info proyek (tampil di halaman Tentang > "Tim di Balik DONUTOPIA"). Kosongkan teks yang tidak perlu.
+  proyek: { kampus: 'Universitas Muhammadiyah Sidoarjo', prodi: 'Bisnis Digital', kelas: '3-A1', matkul: 'Design Web', dosen: 'Akbar Wiguna, S.Pd., M..Pd.', tahun: 2026 },
+
+  // Daftar anggota kelompok (6 orang: 3 cowo, 3 cewe). avatar: 'cowo' / 'cewe'.
+  // foto: 'images/tim/nama-file' (tanpa .jpg, opsional). nim: boleh dikosongkan.
+  anggota: [
+    { nama: 'Dika', peran: 'Contact Person',                  avatar: 'cowo', foto: '', nim: '' },
+    { nama: 'Chelsea',  peran: 'Contact Person',              avatar: 'cewe', foto: '', nim: '' },
+    { nama: 'Raizal', peran: 'Tim Produksi Donat',            avatar: 'cowo', foto: '', nim: '' },
+    { nama: 'Zahra',  peran: 'Tim Produksi Alat Tulis (ATK)', avatar: 'cewe', foto: '', nim: '' },
+    { nama: 'Farah',  peran: 'Admin Keuangan',                avatar: 'cewe', foto: '', nim: '' },
+    { nama: 'Candra', peran: 'Admin Pesanan',                 avatar: 'cowo', foto: '', nim: '' }
+  ]
 };

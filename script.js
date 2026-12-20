@@ -52,9 +52,31 @@ if ($('#cpList')) $('#cpList').innerHTML = DONUTOPIA.kontak.map(c => `
       <a class="btn ghost" href="tel:+${c.wa}">Telepon</a>
     </div>
   </div>`).join('');
-$$('.cp .av[data-foto]').forEach(av => {                   // jika ada foto asli di folder, ganti ilustrasinya
-  if (av.dataset.foto) tryImg(av.dataset.foto, av.getAttribute('aria-label'), img => { av.innerHTML = ''; av.appendChild(img); }, () => {});
+const loadFotos = () => $$('.cp .av[data-foto]').forEach(av => {   // jika ada foto asli di folder, ganti ilustrasinya
+  if (!av.dataset.foto || av.dataset.done) return; av.dataset.done = '1';
+  tryImg(av.dataset.foto, av.getAttribute('aria-label'), img => { av.innerHTML = ''; av.appendChild(img); }, () => {});
 });
+loadFotos();
+
+/* ===== TIM DI BALIK WEBSITE (halaman Tentang) ===== */
+if ($('#timList')) {
+  const pr = DONUTOPIA.proyek || {}, esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const who = [pr.prodi && 'mahasiswa ' + pr.prodi, pr.kelas && 'kelas ' + pr.kelas, pr.kampus].filter(Boolean).join(', ');
+  $('#timIntro').textContent = 'DONUTOPIA adalah website UMKM yang dibuat sebagai tugas kuliah' + (pr.matkul ? ' mata kuliah ' + pr.matkul : '') +
+    (who ? ' oleh kelompok ' + who : '') + (pr.tahun ? ' (' + pr.tahun + ')' : '') + '.' + (pr.dosen ? ' Dosen pengampu: ' + pr.dosen + '.' : '') +
+    ' Kenali anggota tim di balik website ini.';
+  const card = m => `
+    <div class="cp member">
+      <div class="av" role="img" aria-label="${esc(m.nama)}" data-foto="${esc(m.foto || '')}">${AVATAR[m.avatar] || '👤'}</div>
+      <h3>${esc(m.nama)}</h3><span class="role">${esc(m.peran)}</span>${m.nim ? `<small>NIM ${esc(m.nim)}</small>` : ''}
+    </div>`;
+  const all = DONUTOPIA.anggota || [];
+  $('#timList').innerHTML = ['cowo', 'cewe'].map(g => {           // baris 1: semua cowo, baris 2: semua cewe
+    const rows = all.filter(m => (m.avatar === 'cewe' ? 'cewe' : 'cowo') === g);
+    return rows.length ? `<div class="tim-row">${rows.map(card).join('')}</div>` : '';
+  }).join('');
+  loadFotos();
+}
 
 /* ===== KERANJANG KUNING ===== */
 const rupiah = n => 'Rp ' + n.toLocaleString('id-ID');
@@ -149,9 +171,6 @@ function showPay() {
   $('#payTitle').textContent = 'Bayar via ' + p.nama;
   $('#payNum').textContent = p.nomor; $('#payName').textContent = 'a.n. ' + p.atasNama;
   $('#payAmt').textContent = rupiah(total());
-  const box = $('#payQr'); box.innerHTML = '<span class="hint">Memuat QR…</span>';
-  tryImg(p.qr, 'QRIS ' + p.nama, img => { box.innerHTML = ''; box.appendChild(img); },
-    () => { box.innerHTML = '<span class="hint">QR belum tersedia, gunakan nomor di atas.</span>'; });
 }
 $('#cPay').onchange = showPay;
 $('#payCopy').onclick = async () => {

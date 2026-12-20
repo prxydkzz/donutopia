@@ -409,3 +409,37 @@ main.inner .sec{padding-top:34px}
 .cp .av{width:104px;height:104px;margin-bottom:14px;border:4px solid var(--pink-l);box-shadow:0 6px 16px rgba(236,72,153,.25);overflow:hidden;transition:transform .3s}
 .cp:hover .av{transform:scale(1.06) rotate(-3deg)}
 .cp .av svg,.cp .av img{width:100%;height:100%;display:block;object-fit:cover}
+
+/* ===== TIM DI BALIK WEBSITE ===== */
+#tim{scroll-margin-top:80px}
+.tim-intro{max-width:700px;margin:-8px auto 28px;text-align:center;color:var(--gray)}
+.tim-grid{display:flex;flex-direction:column;gap:20px;max-width:900px;margin:0 auto}
+.tim-row{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.tim-row .cp{flex:0 0 calc((100% - 40px) / 3);max-width:270px;min-width:0}
+.tim-grid .cp{padding:24px 14px}
+.tim-grid .cp .av{width:92px;height:92px}
+.tim-grid h3{font-size:1.15rem}
+.member .role{display:inline-block;margin-top:6px;padding:4px 14px;border-radius:99px;background:var(--pink-l);color:var(--pink-d);font-weight:700;font-size:.85rem}
+.member small{display:block;margin-top:8px;color:var(--gray)}
+.f-tim a{color:inherit;text-decoration:underline}
+
+/* ===== HP: tim 3 sejajar per baris & footer ringkas ===== */
+.f-copy{font-size:.9rem}
+@media(max-width:600px){
+  .tim-grid{gap:12px}
+  .tim-row{gap:8px;flex-wrap:nowrap}
+  .tim-row .cp{flex:1 1 0;padding:14px 4px}
+  .tim-grid .cp .av{width:64px;height:64px;border-width:3px;margin-bottom:8px}
+  .tim-grid h3{font-size:.85rem;margin-bottom:4px}
+  .member .role{display:block;margin-top:2px;padding:3px 6px;font-size:.62rem;line-height:1.25;border-radius:10px}
+  .member small{font-size:.6rem;margin-top:4px}
+  .tim-intro{font-size:.9rem;margin-bottom:20px}
+
+  footer{padding:12px 10px;gap:5px}
+  footer .f-logo{display:none}
+  footer .f-links{flex-wrap:nowrap;gap:2.4vw;font-size:clamp(9px,2.8vw,12px)}
+  footer .f-links a{white-space:nowrap}
+  footer .f-copy{font-size:clamp(9px,2.8vw,12px);margin:0}
+  footer .f-love,footer .f-tim{display:none}
+  #musicBtn{width:42px;height:42px;left:12px;bottom:12px}
+}
