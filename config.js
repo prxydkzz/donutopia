@@ -21,9 +21,9 @@ const DONUTOPIA = {
   // !! GANTI nomor & nama rekening tim keuangan di bawah dengan yang asli !!
   bayar: {
     cod:       { nama: 'Cash di tempat (COD)', ewallet: false },
-    dana:      { nama: 'DANA',      ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '081200000011' },
-    shopeepay: { nama: 'ShopeePay', ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '081200000013' },
-    seabank:   { nama: 'SeaBank',   ewallet: true, atasNama: 'Tim Keuangan DONUTOPIA', nomor: '901234567890' }
+    dana:      { nama: 'DANA',      ewallet: true, atasNama: 'Farah ardiyanti nur safitri', nomor: '088994297896' },
+    shopeepay: { nama: 'ShopeePay', ewallet: true, atasNama: 'Farah ardiyanti nur safitri', nomor: '087867137095' },
+    seabank:   { nama: 'SeaBank',   ewallet: true, atasNama: 'Marshelinomorgan', nomor: '901404862840' }
   },
 
   // Backsound santai (taruh file mp3 di folder audio/)
