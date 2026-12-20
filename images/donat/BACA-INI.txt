@@ -1,0 +1,16 @@
+TARUH GAMBAR PRODUK DI FOLDER INI
+=================================
+Beri nama file persis seperti di bawah (format .jpg, .jpeg, .png, atau .webp):
+
+  glazed-original.jpg   ->  Glazed Original
+  choco-melt.jpg   ->  Choco Melt
+  strawberry-pink.jpg   ->  Strawberry Pink
+  cinnamon-sugar.jpg   ->  Cinnamon Sugar
+  choco-peanut.jpg   ->  Choco Peanut
+  blueberry-cream.jpg   ->  Blueberry Cream
+
+- Ukuran bebas, tetapi lebih baik kotak (rasio 1:1), misalnya 800 x 800 px.
+  Gambar yang tidak persegi akan otomatis dipotong bagian tengahnya menjadi kotak 1:1.
+- Selama gambar belum ada, website menampilkan ikon emoji sebagai pengganti.
+- Menambah produk baru? Salin satu kartu di file HTML-nya, lalu ubah data-img="images/donat/nama-file"
+  sesuai nama file gambarmu (tanpa ekstensi).

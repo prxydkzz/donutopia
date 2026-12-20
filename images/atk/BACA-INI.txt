@@ -1,0 +1,16 @@
+TARUH GAMBAR PRODUK DI FOLDER INI
+=================================
+Beri nama file persis seperti di bawah (format .jpg, .jpeg, .png, atau .webp):
+
+  pensil-2b-12-pcs.jpg   ->  Pensil 2B (12 pcs)
+  pulpen-gel-pastel.jpg   ->  Pulpen Gel Pastel
+  buku-tulis-38-lembar.jpg   ->  Buku Tulis 38 Lembar
+  sticky-notes.jpg   ->  Sticky Notes
+  penggaris-30-cm.jpg   ->  Penggaris 30 cm
+  gunting-lem-set.jpg   ->  Gunting & Lem Set
+
+- Ukuran bebas, tetapi lebih baik kotak (rasio 1:1), misalnya 800 x 800 px.
+  Gambar yang tidak persegi akan otomatis dipotong bagian tengahnya menjadi kotak 1:1.
+- Selama gambar belum ada, website menampilkan ikon emoji sebagai pengganti.
+- Menambah produk baru? Salin satu kartu di file HTML-nya, lalu ubah data-img="images/atk/nama-file"
+  sesuai nama file gambarmu (tanpa ekstensi).
